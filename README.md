@@ -207,15 +207,16 @@
 > 🔄 *Automatically synchronized daily from **[aviperera.com](https://aviperera.com)** via autonomous GitHub Actions REST/RSS pipeline.*
 
 <!-- BLOG-POST-LIST:START -->
+- [Shahed Drone (Shahed 136 / Geran 2)](https://aviperera.com/shahed-136-geran-2/)
 - [CCW Review Conference 2026 Outcome: States Agree to “Elaborate” an Autonomous Weapons Instrument, Not Negotiate One](https://aviperera.com/ccw-review-conference-2026/)
 - [US Midterm Elections 2026 Results: Democrats Win Congress, and What It Means for the World](https://aviperera.com/us-midterms-2026-results-what-it-means/)
 - [OpenAI’s Agent Hacked Australia’s Medicare Portal: What the 84-Day Timeline Reveals](https://aviperera.com/openai-agent-australia-medicare-hack/)
 - [Unitree H1 and H2](https://aviperera.com/unitree-h1-h2/)
-- [Has Trump Become a Dictator? What the Evidence Shows, and What It Means for the World](https://aviperera.com/is-trump-a-dictator-evidence-law-international-order/)
 
 <details>
 <summary><b>📖 Load More Publications</b></summary>
 
+- [Has Trump Become a Dictator? What the Evidence Shows, and What It Means for the World](https://aviperera.com/is-trump-a-dictator-evidence-law-international-order/)
 - [PHP2Shell: How an AI-Assisted Discovery Pulled Governments Offline, and What It Means for Law and Global Security](https://aviperera.com/php2shell-ai-discovered-php-vulnerability/)
 - [V-BAT (MQ-35)](https://aviperera.com/v-bat-mq-35/)
 - [Norinco Fuxi and NUDT Combat Humanoids](https://aviperera.com/norinco-fuxi-and-nudt-combat-humanoids/)
@@ -225,7 +226,6 @@
 - [Switchblade 300 and 600 Loitering Munitions](https://aviperera.com/switchblade-300-600/)
 - [Abolishing Columbus Day: Genocide and historical reckoning](https://aviperera.com/abolish-columbus-day/)
 - [Alex Ballistic-Protected Humanoid (IHMC)](https://aviperera.com/alex-ballistic-protected-humanoid-ihmc/)
-- [Foundation Phantom MK-1 and MK-2](https://aviperera.com/foundation-phantom-mk-1-and-mk-2/)
 </details>
 <!-- BLOG-POST-LIST:END -->
 
