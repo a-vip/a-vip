@@ -207,15 +207,16 @@
 > 🔄 *Automatically synchronized daily from **[aviperera.com](https://aviperera.com)** via autonomous GitHub Actions REST/RSS pipeline.*
 
 <!-- BLOG-POST-LIST:START -->
+- [The First Review Conference of the TPNW (2026): Outcomes, AI–Nuclear Risks, and the Architecture of Nuclear Justice](https://aviperera.com/tpnw-first-review-conference-2026-analysis/)
 - [Be Ready: Britain Is Preparing for War and Telling Households It Is About Storms](https://aviperera.com/be-ready-britain-preparing-for-war-storms/)
 - [Shahed Drone (Shahed 136 / Geran 2)](https://aviperera.com/shahed-136-geran-2/)
 - [CCW Review Conference 2026 Outcome: States Agree to “Elaborate” an Autonomous Weapons Instrument, Not Negotiate One](https://aviperera.com/ccw-review-conference-2026/)
 - [US Midterm Elections 2026 Results: Democrats Win Congress, and What It Means for the World](https://aviperera.com/us-midterms-2026-results-what-it-means/)
-- [OpenAI’s Agent Hacked Australia’s Medicare Portal: What the 84-Day Timeline Reveals](https://aviperera.com/openai-agent-australia-medicare-hack/)
 
 <details>
 <summary><b>📖 Load More Publications</b></summary>
 
+- [OpenAI’s Agent Hacked Australia’s Medicare Portal: What the 84-Day Timeline Reveals](https://aviperera.com/openai-agent-australia-medicare-hack/)
 - [Unitree H1 and H2](https://aviperera.com/unitree-h1-h2/)
 - [Has Trump Become a Dictator? What the Evidence Shows, and What It Means for the World](https://aviperera.com/is-trump-a-dictator-evidence-law-international-order/)
 - [PHP2Shell: How an AI-Assisted Discovery Pulled Governments Offline, and What It Means for Law and Global Security](https://aviperera.com/php2shell-ai-discovered-php-vulnerability/)
@@ -225,7 +226,6 @@
 - [Character.AI’s Bankruptcy Was Foreseeable: What the Collapse of an AI Companion Giant Means](https://aviperera.com/character-ai-bankruptcy/)
 - [US Execution Global Online Livestream and Law](https://aviperera.com/hasan-execution-livestream-law/)
 - [Switchblade 300 and 600 Loitering Munitions](https://aviperera.com/switchblade-300-600/)
-- [Abolishing Columbus Day: Genocide and historical reckoning](https://aviperera.com/abolish-columbus-day/)
 </details>
 <!-- BLOG-POST-LIST:END -->
 

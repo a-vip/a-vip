@@ -28,13 +28,13 @@
   <!-- Header -->
   <rect x="16" y="14" width="1048" height="32" rx="6" fill="#0B1322" stroke="#1E3A5F" stroke-width="0.8"/>
   <circle cx="32" cy="30" r="4.5" fill="#38BDF8"/>
-  <text x="45" y="34" class="font-mono" font-size="11.5" font-weight="700" fill="#E2E8F0" letter-spacing="1.3">COMBINED PROGRAMMING LANGUAGE DISTRIBUTION // ALL 55 REPOSITORIES AGGREGATED</text>
-  <text x="1048" y="34" text-anchor="end" class="font-mono" font-size="11" font-weight="700" fill="#38BDF8">29.0 MB INDEXED SOURCE &amp; ML ASSETS</text>
+  <text x="45" y="34" class="font-mono" font-size="11.5" font-weight="700" fill="#E2E8F0" letter-spacing="1.3">COMBINED PROGRAMMING LANGUAGE DISTRIBUTION // ALL 56 REPOSITORIES AGGREGATED</text>
+  <text x="1048" y="34" text-anchor="end" class="font-mono" font-size="11" font-weight="700" fill="#38BDF8">29.4 MB INDEXED SOURCE &amp; ML ASSETS</text>
 
   <!-- Full-Width Spectrum Strip -->
   <rect x="16" y="54" width="1048" height="48" rx="8" fill="#0D1627" fill-opacity="0.78" stroke="#1E3A5F" stroke-width="0.9"/>
   <text x="30" y="70" class="font-mono" font-size="9.5" font-weight="700" fill="#94A3B8" letter-spacing="1">PORTFOLIO-WIDE COMPOSITE LANGUAGE SPECTRUM (WEIGHTED BY REPOSITORY FOOTPRINT &amp; CODEBASE VOLUME)</text>
-  <rect x="30.0" y="78" width="238.6" height="14" rx="3" fill="#38BDF8"/><rect x="270.6" y="78" width="152.2" height="14" rx="3" fill="#FACC15"/><rect x="424.7" y="78" width="157.5" height="14" rx="3" fill="#F97316"/><rect x="584.3" y="78" width="112.2" height="14" rx="3" fill="#A855F7"/><rect x="698.5" y="78" width="115.7" height="14" rx="3" fill="#10B981"/><rect x="816.2" y="78" width="77.2" height="14" rx="3" fill="#6366F1"/><rect x="895.4" y="78" width="75.5" height="14" rx="3" fill="#00F0FF"/><rect x="972.9" y="78" width="75.1" height="14" rx="3" fill="#EC4899"/>
+  <rect x="30.0" y="78" width="241.6" height="14" rx="3" fill="#38BDF8"/><rect x="273.6" y="78" width="159.7" height="14" rx="3" fill="#FACC15"/><rect x="435.4" y="78" width="154.8" height="14" rx="3" fill="#F97316"/><rect x="592.2" y="78" width="110.3" height="14" rx="3" fill="#A855F7"/><rect x="704.5" y="78" width="113.7" height="14" rx="3" fill="#10B981"/><rect x="820.1" y="78" width="75.8" height="14" rx="3" fill="#6366F1"/><rect x="898.0" y="78" width="74.3" height="14" rx="3" fill="#00F0FF"/><rect x="974.3" y="78" width="73.7" height="14" rx="3" fill="#EC4899"/>
 
   <!-- Left Panel: Combined Distribution Donut & Code Volume Share -->
   <rect x="16" y="110" width="486" height="308" rx="8" fill="#0D1627" fill-opacity="0.78" stroke="#1E3A5F" stroke-width="0.9"/>
@@ -42,9 +42,9 @@
 
   <!-- Donut Chart -->
   <circle cx="138.0" cy="256.0" r="74.0" fill="none" stroke="#0B1322" stroke-width="22"/>
-  <circle cx="138.0" cy="256.0" r="74.0" fill="none" stroke="#38BDF8" stroke-width="20" stroke-dasharray="106.67 464.96" stroke-dashoffset="-0.00" transform="rotate(-90 138.0 256.0)"/><circle cx="138.0" cy="256.0" r="74.0" fill="none" stroke="#FACC15" stroke-width="20" stroke-dasharray="67.27 464.96" stroke-dashoffset="-109.67" transform="rotate(-90 138.0 256.0)"/><circle cx="138.0" cy="256.0" r="74.0" fill="none" stroke="#F97316" stroke-width="20" stroke-dasharray="69.72 464.96" stroke-dashoffset="-179.94" transform="rotate(-90 138.0 256.0)"/><circle cx="138.0" cy="256.0" r="74.0" fill="none" stroke="#A855F7" stroke-width="20" stroke-dasharray="49.07 464.96" stroke-dashoffset="-252.66" transform="rotate(-90 138.0 256.0)"/><circle cx="138.0" cy="256.0" r="74.0" fill="none" stroke="#10B981" stroke-width="20" stroke-dasharray="50.65 464.96" stroke-dashoffset="-304.73" transform="rotate(-90 138.0 256.0)"/><circle cx="138.0" cy="256.0" r="74.0" fill="none" stroke="#6366F1" stroke-width="20" stroke-dasharray="33.10 464.96" stroke-dashoffset="-358.38" transform="rotate(-90 138.0 256.0)"/><circle cx="138.0" cy="256.0" r="74.0" fill="none" stroke="#00F0FF" stroke-width="20" stroke-dasharray="32.35 464.96" stroke-dashoffset="-394.48" transform="rotate(-90 138.0 256.0)"/><circle cx="138.0" cy="256.0" r="74.0" fill="none" stroke="#EC4899" stroke-width="20" stroke-dasharray="32.13 464.96" stroke-dashoffset="-429.83" transform="rotate(-90 138.0 256.0)"/>
+  <circle cx="138.0" cy="256.0" r="74.0" fill="none" stroke="#38BDF8" stroke-width="20" stroke-dasharray="108.06 464.96" stroke-dashoffset="-0.00" transform="rotate(-90 138.0 256.0)"/><circle cx="138.0" cy="256.0" r="74.0" fill="none" stroke="#FACC15" stroke-width="20" stroke-dasharray="70.72 464.96" stroke-dashoffset="-111.06" transform="rotate(-90 138.0 256.0)"/><circle cx="138.0" cy="256.0" r="74.0" fill="none" stroke="#F97316" stroke-width="20" stroke-dasharray="68.48 464.96" stroke-dashoffset="-184.78" transform="rotate(-90 138.0 256.0)"/><circle cx="138.0" cy="256.0" r="74.0" fill="none" stroke="#A855F7" stroke-width="20" stroke-dasharray="48.18 464.96" stroke-dashoffset="-256.26" transform="rotate(-90 138.0 256.0)"/><circle cx="138.0" cy="256.0" r="74.0" fill="none" stroke="#10B981" stroke-width="20" stroke-dasharray="49.73 464.96" stroke-dashoffset="-307.44" transform="rotate(-90 138.0 256.0)"/><circle cx="138.0" cy="256.0" r="74.0" fill="none" stroke="#6366F1" stroke-width="20" stroke-dasharray="32.48 464.96" stroke-dashoffset="-360.17" transform="rotate(-90 138.0 256.0)"/><circle cx="138.0" cy="256.0" r="74.0" fill="none" stroke="#00F0FF" stroke-width="20" stroke-dasharray="31.77 464.96" stroke-dashoffset="-395.66" transform="rotate(-90 138.0 256.0)"/><circle cx="138.0" cy="256.0" r="74.0" fill="none" stroke="#EC4899" stroke-width="20" stroke-dasharray="31.53 464.96" stroke-dashoffset="-430.43" transform="rotate(-90 138.0 256.0)"/>
   <circle cx="138.0" cy="256.0" r="54" fill="#08101D" stroke="#1E3A5F" stroke-width="1"/>
-  <text x="138.0" y="252.0" text-anchor="middle" class="font-sans" font-size="22" font-weight="800" fill="#F8FAFC">55</text>
+  <text x="138.0" y="252.0" text-anchor="middle" class="font-sans" font-size="22" font-weight="800" fill="#F8FAFC">56</text>
   <text x="138.0" y="269.0" text-anchor="middle" class="font-mono" font-size="8.5" font-weight="700" fill="#00F0FF">REPOSITORIES</text>
   <text x="138.0" y="281.0" text-anchor="middle" class="font-mono" font-size="8" fill="#64748B">14 LANGUAGES</text>
 
@@ -53,49 +53,49 @@
         <g transform="translate(242, 148)">
           <rect x="0" y="-10" width="10" height="10" rx="2.5" fill="#38BDF8"/>
           <text x="16" y="-1" class="font-sans" font-size="11.5" font-weight="700" fill="#F1F5F9">Python</text>
-          <text x="155" y="-1" text-anchor="end" class="font-mono" font-size="11" font-weight="700" fill="#38BDF8">23.6%</text>
-          <text x="166" y="-1" class="font-mono" font-size="10" fill="#94A3B8">(975 KB)</text>
+          <text x="155" y="-1" text-anchor="end" class="font-mono" font-size="11" font-weight="700" fill="#38BDF8">23.9%</text>
+          <text x="166" y="-1" class="font-mono" font-size="10" fill="#94A3B8">(1.00 MB)</text>
         </g>
         <g transform="translate(242, 180)">
           <rect x="0" y="-10" width="10" height="10" rx="2.5" fill="#FACC15"/>
           <text x="16" y="-1" class="font-sans" font-size="11.5" font-weight="700" fill="#F1F5F9">JavaScript</text>
-          <text x="155" y="-1" text-anchor="end" class="font-mono" font-size="11" font-weight="700" fill="#FACC15">15.1%</text>
-          <text x="166" y="-1" class="font-mono" font-size="10" fill="#94A3B8">(6.36 MB)</text>
+          <text x="155" y="-1" text-anchor="end" class="font-mono" font-size="11" font-weight="700" fill="#FACC15">15.9%</text>
+          <text x="166" y="-1" class="font-mono" font-size="10" fill="#94A3B8">(6.62 MB)</text>
         </g>
         <g transform="translate(242, 212)">
           <rect x="0" y="-10" width="10" height="10" rx="2.5" fill="#F97316"/>
           <text x="16" y="-1" class="font-sans" font-size="11.5" font-weight="700" fill="#F1F5F9">HTML5 / WebGL</text>
-          <text x="155" y="-1" text-anchor="end" class="font-mono" font-size="11" font-weight="700" fill="#F97316">15.6%</text>
+          <text x="155" y="-1" text-anchor="end" class="font-mono" font-size="11" font-weight="700" fill="#F97316">15.4%</text>
           <text x="166" y="-1" class="font-mono" font-size="10" fill="#94A3B8">(3.29 MB)</text>
         </g>
         <g transform="translate(242, 244)">
           <rect x="0" y="-10" width="10" height="10" rx="2.5" fill="#A855F7"/>
           <text x="16" y="-1" class="font-sans" font-size="11.5" font-weight="700" fill="#F1F5F9">CSS3 / SCSS</text>
-          <text x="155" y="-1" text-anchor="end" class="font-mono" font-size="11" font-weight="700" fill="#A855F7">11.2%</text>
+          <text x="155" y="-1" text-anchor="end" class="font-mono" font-size="11" font-weight="700" fill="#A855F7">11.0%</text>
           <text x="166" y="-1" class="font-mono" font-size="10" fill="#94A3B8">(1.01 MB)</text>
         </g>
         <g transform="translate(242, 276)">
           <rect x="0" y="-10" width="10" height="10" rx="2.5" fill="#10B981"/>
           <text x="16" y="-1" class="font-sans" font-size="11.5" font-weight="700" fill="#F1F5F9">Jupyter / ML</text>
-          <text x="155" y="-1" text-anchor="end" class="font-mono" font-size="11" font-weight="700" fill="#10B981">11.5%</text>
+          <text x="155" y="-1" text-anchor="end" class="font-mono" font-size="11" font-weight="700" fill="#10B981">11.3%</text>
           <text x="166" y="-1" class="font-mono" font-size="10" fill="#94A3B8">(10.99 MB)</text>
         </g>
         <g transform="translate(242, 308)">
           <rect x="0" y="-10" width="10" height="10" rx="2.5" fill="#6366F1"/>
           <text x="16" y="-1" class="font-sans" font-size="11.5" font-weight="700" fill="#F1F5F9">PHP</text>
-          <text x="155" y="-1" text-anchor="end" class="font-mono" font-size="11" font-weight="700" fill="#6366F1">7.8%</text>
+          <text x="155" y="-1" text-anchor="end" class="font-mono" font-size="11" font-weight="700" fill="#6366F1">7.6%</text>
           <text x="166" y="-1" class="font-mono" font-size="10" fill="#94A3B8">(3.90 MB)</text>
         </g>
         <g transform="translate(242, 340)">
           <rect x="0" y="-10" width="10" height="10" rx="2.5" fill="#00F0FF"/>
           <text x="16" y="-1" class="font-sans" font-size="11.5" font-weight="700" fill="#F1F5F9">TypeScript</text>
-          <text x="155" y="-1" text-anchor="end" class="font-mono" font-size="11" font-weight="700" fill="#00F0FF">7.6%</text>
-          <text x="166" y="-1" class="font-mono" font-size="10" fill="#94A3B8">(2.51 MB)</text>
+          <text x="155" y="-1" text-anchor="end" class="font-mono" font-size="11" font-weight="700" fill="#00F0FF">7.5%</text>
+          <text x="166" y="-1" class="font-mono" font-size="10" fill="#94A3B8">(2.55 MB)</text>
         </g>
         <g transform="translate(242, 372)">
           <rect x="0" y="-10" width="10" height="10" rx="2.5" fill="#EC4899"/>
           <text x="16" y="-1" class="font-sans" font-size="11.5" font-weight="700" fill="#F1F5F9">Shell / TeX</text>
-          <text x="155" y="-1" text-anchor="end" class="font-mono" font-size="11" font-weight="700" fill="#EC4899">7.6%</text>
+          <text x="155" y="-1" text-anchor="end" class="font-mono" font-size="11" font-weight="700" fill="#EC4899">7.4%</text>
           <text x="166" y="-1" class="font-mono" font-size="10" fill="#94A3B8">(28 KB)</text>
         </g>
 
@@ -107,58 +107,58 @@
   
         <g transform="translate(526, 142)">
           <text x="0" y="0" class="font-sans" font-size="11" font-weight="700" fill="#E2E8F0">Python</text>
-          <text x="518" y="0" text-anchor="end" class="font-mono" font-size="10.5" font-weight="700" fill="#38BDF8">28 repos (25 primary)</text>
+          <text x="518" y="0" text-anchor="end" class="font-mono" font-size="10.5" font-weight="700" fill="#38BDF8">29 repos (26 primary)</text>
           <rect x="0" y="6" width="518" height="8" rx="3" fill="#0B1322" stroke="#1E293B" stroke-width="0.6"/>
           <rect x="0" y="6" width="490.0" height="8" rx="3" fill="#38BDF8"/>
           <text x="0" y="24" class="font-sans" font-size="9.2" fill="#64748B">OSINT Harvesters · FastMCP Legal Server · Sentinels · AI Evaluators</text>
         </g>
         <g transform="translate(526, 176)">
           <text x="0" y="0" class="font-sans" font-size="11" font-weight="700" fill="#E2E8F0">JavaScript (ES6+ / React / Next.js)</text>
-          <text x="518" y="0" text-anchor="end" class="font-mono" font-size="10.5" font-weight="700" fill="#FACC15">17 repos (9 primary)</text>
+          <text x="518" y="0" text-anchor="end" class="font-mono" font-size="10.5" font-weight="700" fill="#FACC15">18 repos (11 primary)</text>
           <rect x="0" y="6" width="518" height="8" rx="3" fill="#0B1322" stroke="#1E293B" stroke-width="0.6"/>
-          <rect x="0" y="6" width="297.5" height="8" rx="3" fill="#FACC15"/>
+          <rect x="0" y="6" width="304.1" height="8" rx="3" fill="#FACC15"/>
           <text x="0" y="24" class="font-sans" font-size="9.2" fill="#64748B">SovDash 3D Cesium Globe · RankScope · Echo Chamber · AI Connections</text>
         </g>
         <g transform="translate(526, 210)">
           <text x="0" y="0" class="font-sans" font-size="11" font-weight="700" fill="#E2E8F0">HTML5 / Canvas / WebGL</text>
           <text x="518" y="0" text-anchor="end" class="font-mono" font-size="10.5" font-weight="700" fill="#F97316">19 repos (9 primary)</text>
           <rect x="0" y="6" width="518" height="8" rx="3" fill="#0B1322" stroke="#1E293B" stroke-width="0.6"/>
-          <rect x="0" y="6" width="332.5" height="8" rx="3" fill="#F97316"/>
+          <rect x="0" y="6" width="321.0" height="8" rx="3" fill="#F97316"/>
           <text x="0" y="24" class="font-sans" font-size="9.2" fill="#64748B">Global AI Policy Tracker · Ethics Dashboard · Echo Realm RPG · Scorecard</text>
         </g>
         <g transform="translate(526, 244)">
           <text x="0" y="0" class="font-sans" font-size="11" font-weight="700" fill="#E2E8F0">CSS3 / SCSS / Cyberpunk HUD</text>
           <text x="518" y="0" text-anchor="end" class="font-mono" font-size="10.5" font-weight="700" fill="#A855F7">15 repos (1 primary)</text>
           <rect x="0" y="6" width="518" height="8" rx="3" fill="#0B1322" stroke="#1E293B" stroke-width="0.6"/>
-          <rect x="0" y="6" width="262.5" height="8" rx="3" fill="#A855F7"/>
+          <rect x="0" y="6" width="253.4" height="8" rx="3" fill="#A855F7"/>
           <text x="0" y="24" class="font-sans" font-size="9.2" fill="#64748B">Bespoke Dark-Mode Telemetry UI · Responsive Animations · Design Systems</text>
         </g>
         <g transform="translate(526, 278)">
           <text x="0" y="0" class="font-sans" font-size="11" font-weight="700" fill="#E2E8F0">Jupyter / TensorFlow / ML</text>
           <text x="518" y="0" text-anchor="end" class="font-mono" font-size="10.5" font-weight="700" fill="#10B981">8 repos (8 primary)</text>
           <rect x="0" y="6" width="518" height="8" rx="3" fill="#0B1322" stroke="#1E293B" stroke-width="0.6"/>
-          <rect x="0" y="6" width="140.0" height="8" rx="3" fill="#10B981"/>
+          <rect x="0" y="6" width="135.2" height="8" rx="3" fill="#10B981"/>
           <text x="0" y="24" class="font-sans" font-size="9.2" fill="#64748B">Computer Vision · Neural Networks · Quantitative Finance · Data Visuals</text>
         </g>
         <g transform="translate(526, 312)">
           <text x="0" y="0" class="font-sans" font-size="11" font-weight="700" fill="#E2E8F0">PHP / WordPress Architecture</text>
           <text x="518" y="0" text-anchor="end" class="font-mono" font-size="10.5" font-weight="700" fill="#6366F1">4 repos (2 primary)</text>
           <rect x="0" y="6" width="518" height="8" rx="3" fill="#0B1322" stroke="#1E293B" stroke-width="0.6"/>
-          <rect x="0" y="6" width="70.0" height="8" rx="3" fill="#6366F1"/>
+          <rect x="0" y="6" width="67.6" height="8" rx="3" fill="#6366F1"/>
           <text x="0" y="24" class="font-sans" font-size="9.2" fill="#64748B">Custom Sovereign Themes · RankScope Self-Hosted Proxy · CMS Security</text>
         </g>
         <g transform="translate(526, 346)">
           <text x="0" y="0" class="font-sans" font-size="11" font-weight="700" fill="#E2E8F0">TypeScript</text>
           <text x="518" y="0" text-anchor="end" class="font-mono" font-size="10.5" font-weight="700" fill="#00F0FF">4 repos (2 primary)</text>
           <rect x="0" y="6" width="518" height="8" rx="3" fill="#0B1322" stroke="#1E293B" stroke-width="0.6"/>
-          <rect x="0" y="6" width="70.0" height="8" rx="3" fill="#00F0FF"/>
+          <rect x="0" y="6" width="67.6" height="8" rx="3" fill="#00F0FF"/>
           <text x="0" y="24" class="font-sans" font-size="9.2" fill="#64748B">LAWS Disarmament Simulator · Article 36 Algorithmic Targeting Engine</text>
         </g>
         <g transform="translate(526, 380)">
           <text x="0" y="0" class="font-sans" font-size="11" font-weight="700" fill="#E2E8F0">Shell / PowerShell / LaTeX / R</text>
           <text x="518" y="0" text-anchor="end" class="font-mono" font-size="10.5" font-weight="700" fill="#EC4899">9 repos (1 primary)</text>
           <rect x="0" y="6" width="518" height="8" rx="3" fill="#0B1322" stroke="#1E293B" stroke-width="0.6"/>
-          <rect x="0" y="6" width="157.5" height="8" rx="3" fill="#EC4899"/>
+          <rect x="0" y="6" width="152.1" height="8" rx="3" fill="#EC4899"/>
           <text x="0" y="24" class="font-sans" font-size="9.2" fill="#64748B">CI/CD Pipelines · Autonomous GitHub Actions · LaTeX/R Academic Reports</text>
         </g>
 </svg>
