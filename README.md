@@ -207,15 +207,16 @@
 > 🔄 *Automatically synchronized daily from **[aviperera.com](https://aviperera.com)** via autonomous GitHub Actions REST/RSS pipeline.*
 
 <!-- BLOG-POST-LIST:START -->
+- [IDF Where’s Daddy?](https://aviperera.com/wheres-daddy/)
 - [IDF Gospel (Habsora)](https://aviperera.com/gospel-habsora/)
 - [Boston Dynamics LS3 AlphaDog](https://aviperera.com/boston-dynamics-ls3-alphadog/)
 - [Google Antigravity Review: A Daily User’s Verdict on the Agent-First IDE, 2.0 and the CLI](https://aviperera.com/google-antigravity-review/)
 - [The First Review Conference of the TPNW (2026): Outcomes, AI–Nuclear Risks, and the Architecture of Nuclear Justice](https://aviperera.com/tpnw-first-review-conference-2026-analysis/)
-- [Be Ready: Britain Is Preparing for War and Telling Households It Is About Storms](https://aviperera.com/be-ready-britain-preparing-for-war-storms/)
 
 <details>
 <summary><b>📖 Load More Publications</b></summary>
 
+- [Be Ready: Britain Is Preparing for War and Telling Households It Is About Storms](https://aviperera.com/be-ready-britain-preparing-for-war-storms/)
 - [Shahed Drone (Shahed 136 / Geran 2)](https://aviperera.com/shahed-136-geran-2/)
 - [CCW Review Conference 2026 Outcome: States Agree to “Elaborate” an Autonomous Weapons Instrument, Not Negotiate One](https://aviperera.com/ccw-review-conference-2026/)
 - [US Midterm Elections 2026 Results: Democrats Win Congress, and What It Means for the World](https://aviperera.com/us-midterms-2026-results-what-it-means/)
@@ -225,7 +226,6 @@
 - [PHP2Shell: How an AI-Assisted Discovery Pulled Governments Offline, and What It Means for Law and Global Security](https://aviperera.com/php2shell-ai-discovered-php-vulnerability/)
 - [V-BAT (MQ-35)](https://aviperera.com/v-bat-mq-35/)
 - [Norinco Fuxi and NUDT Combat Humanoids](https://aviperera.com/norinco-fuxi-and-nudt-combat-humanoids/)
-- [FEDOR Skybot F-850](https://aviperera.com/fedor-skybot-f-850/)
 </details>
 <!-- BLOG-POST-LIST:END -->
 
