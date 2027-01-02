@@ -207,15 +207,16 @@
 > 🔄 *Automatically synchronized daily from **[aviperera.com](https://aviperera.com)** via autonomous GitHub Actions REST/RSS pipeline.*
 
 <!-- BLOG-POST-LIST:START -->
+- [The US Attack on Cuba Is Illegal, and Washington Has Proved Nothing](https://aviperera.com/us-strikes-cuba-illegal/)
 - [Google Suddenly Cancelled My 5 TB AI Pro Plan (and Refunded It): What’s Happening and How to Protect Your Files](https://aviperera.com/google-suddenly-cancelled-my-5-tb-ai-pro-plan-and-refunded-it-whats-happening-and-how-to-protect-your-files/)
 - [IDF Where’s Daddy?](https://aviperera.com/wheres-daddy/)
 - [IDF Gospel (Habsora)](https://aviperera.com/gospel-habsora/)
 - [Boston Dynamics LS3 AlphaDog](https://aviperera.com/boston-dynamics-ls3-alphadog/)
-- [Google Antigravity Review: A Daily User’s Verdict on the Agent-First IDE, 2.0 and the CLI](https://aviperera.com/google-antigravity-review/)
 
 <details>
 <summary><b>📖 Load More Publications</b></summary>
 
+- [Google Antigravity Review: A Daily User’s Verdict on the Agent-First IDE, 2.0 and the CLI](https://aviperera.com/google-antigravity-review/)
 - [The First Review Conference of the TPNW (2026): Outcomes, AI–Nuclear Risks, and the Architecture of Nuclear Justice](https://aviperera.com/tpnw-first-review-conference-2026-analysis/)
 - [Be Ready: Britain Is Preparing for War and Telling Households It Is About Storms](https://aviperera.com/be-ready-britain-preparing-for-war-storms/)
 - [Shahed Drone (Shahed 136 / Geran 2)](https://aviperera.com/shahed-136-geran-2/)
@@ -225,7 +226,6 @@
 - [Unitree H1 and H2](https://aviperera.com/unitree-h1-h2/)
 - [Has Trump Become a Dictator? What the Evidence Shows, and What It Means for the World](https://aviperera.com/is-trump-a-dictator-evidence-law-international-order/)
 - [PHP2Shell: How an AI-Assisted Discovery Pulled Governments Offline, and What It Means for Law and Global Security](https://aviperera.com/php2shell-ai-discovered-php-vulnerability/)
-- [V-BAT (MQ-35)](https://aviperera.com/v-bat-mq-35/)
 </details>
 <!-- BLOG-POST-LIST:END -->
 
